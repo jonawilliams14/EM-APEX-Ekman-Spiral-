@@ -1,0 +1,5 @@
+# Consolidated candidate event figures
+
+Each numbered PNG has four panels: event-mean along- and right-of-stress velocity relative to 100 m, the full paired float tracks with the active event circled, the event-median velocity hodograph, and the 10–100 m integrated event-mean vector. A square marks the pair float's nearest reported location within 48 hours of the event midpoint, when available. For `xr_7782b`, only its own track is shown. The transport is volume transport per unit width (m²/s), derived by trapezoidal integration of the depthwise mean velocity; each bin needs at least two profiles. It excludes the 0–10 m surface layer and retains geostrophic shear, near-inertial motion, and wave effects. It is a quality-review diagnostic, not isolated Ekman transport. Pair assignments are inferred from initial float positions and times. See `index.csv` for event locations and numerical vectors.
+
+A transport of **1–10 m²/s** means **1–10 cubic meters of water per second crossing each meter of horizontal width** over the stated depth interval.

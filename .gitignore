@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.mplconfig/
+data/raw/
+output/bootstrap/analysis_input/
+output/Candidate Events/
+output/hourly_velocity/
